@@ -1,0 +1,14 @@
+schema_version = 1
+
+[browser]
+always_show_status_bar = true
+always_show_tab_bar = false
+chooser_show_hidden = true
+remember_folder_views = true
+show_created_column = true
+show_hidden = false
+show_permanent_deletion = true
+show_preview = false
+show_sidebar = true
+show_sidebar_button = false
+view_mode = "grid"
