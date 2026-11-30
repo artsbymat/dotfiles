@@ -1,0 +1,8 @@
+[ui]
+show_hidden = true
+
+[[repos]]
+name = "home-dotfiles"
+work_tree = "/home/rahmat"
+bare_repo = "/home/rahmat/.dotfiles"
+default_branch = "cachyos-lenovo"
