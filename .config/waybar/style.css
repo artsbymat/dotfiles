@@ -1,0 +1,178 @@
+/* Noctalia Kanagawa dark palette from the generated GTK, KDE, and Kitty themes. */
+@define-color bg-base          #1f1f28;
+@define-color bg-surface       #2a2a37;
+@define-color border-subtle    #333343;
+
+@define-color text-main        #dcd7ba;
+@define-color text-muted       #c8c093;
+@define-color text-faded       #938aa9;
+@define-color accent           #76946a;
+@define-color accent-bright    #98bb6c;
+
+@define-color pill-bg          #333343;
+@define-color pill-border      #76946a;
+@define-color pill-text        @text-main;
+
+/* Lighten the Kanagawa error red for legible text and alerts. */
+@define-color status-critical  mix(#c34043, @text-main, 0.45);
+
+/* -----------------------------------------------------
+ * GLOBAL RESETS
+ * ----------------------------------------------------- */
+* {
+  border: none;
+  border-radius: 5px;
+  min-height: 0;
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  font-weight: 500;
+  font-size: 14px;
+  padding: 0;
+}
+
+window#waybar {
+  background: transparent;
+  border: transparent;
+}
+
+tooltip {
+  background-color: @bg-base;
+  border: 1px solid @border-subtle;
+  color: @text-main;
+}
+
+/* -----------------------------------------------------
+ * COMMON MODULE SPACING
+ * ----------------------------------------------------- */
+#clock,
+#tray,
+#bluetooth,
+#privacy,
+#pulseaudio,
+#language,
+#window {
+  margin: 6px 6px 6px 0px;
+  padding: 2px 8px;
+}
+
+/* -----------------------------------------------------
+ * WORKSPACES & WINDOW (LEFT MODULES)
+ * ----------------------------------------------------- */
+#workspaces {
+  background-color: @bg-surface;
+  margin: 6px 0px 6px 0px;
+  border: 1px solid @border-subtle;
+}
+
+#submap {
+  background-color: @bg-surface;
+  margin: 6px 0px 6px 6px;
+  border: 1px solid @border-subtle;
+  padding: 2px 8px;
+  color: @accent;
+}
+
+#workspaces button {
+  all: initial;
+  min-width: 0;
+  box-shadow: inset 0 -3px transparent;
+  padding: 2px 4px;
+  color: @text-muted;
+}
+
+#workspaces button.empty {
+  color: @text-faded;
+}
+
+#workspaces button.visible {
+  color: @accent;
+  font-weight: bold;
+}
+
+#workspaces button.active {
+  background-color: @accent;
+  border-radius: 4px;
+  color: @bg-base;
+  font-weight: bold;
+}
+
+#workspaces button.urgent {
+  background-color: @status-critical;
+  color: @bg-base;
+}
+
+#window {
+  margin: 6px 0px 6px 6px;
+  background-color: @bg-surface;
+  color: @text-main;
+  border: 1px solid @border-subtle;
+}
+
+window#waybar.empty #window {
+  background-color: transparent;
+  border: none;
+}
+
+/* -----------------------------------------------------
+ * ACCENT MODULES (RIGHT MODULES)
+ * ----------------------------------------------------- */
+#clock {
+  background-color: @pill-bg;
+  border: 1px solid @pill-border;
+  color: @pill-text;
+  font-weight: 600;
+}
+
+#bluetooth,
+#privacy,
+#pulseaudio,
+#language {
+  background-color: @pill-bg;
+  border: 1px solid @pill-border;
+  color: @pill-text;
+}
+
+/* -----------------------------------------------------
+ * CRITICAL & WARNING STATES
+ * ----------------------------------------------------- */
+#pulseaudio.muted,
+#pulseaudio.source-muted {
+  color: @status-critical;
+}
+
+#battery.warning,
+#battery.critical,
+#battery.urgent {
+  background-color: @status-critical;
+  border: 1px solid @status-critical;
+  color: @bg-base;
+}
+
+#tray {
+  background-color: @bg-surface;
+  border: 1px solid @border-subtle;
+}
+
+/* -----------------------------------------------------
+ * BATTERY
+ * ----------------------------------------------------- */
+@keyframes charging-animation {
+  50% {
+    background-color: mix(@pill-bg, @accent, 0.3);
+    border: 1px solid @accent-bright;
+  }
+}
+
+#battery {
+  margin: 6px 6px 6px 0px;
+  padding: 2px 8px 2px 8px;
+  border-radius: 5px 5px 5px 5px;
+  border: 1px solid @pill-border;
+  background-color: @pill-bg;
+  color: @pill-text;
+}
+
+#battery.charging {
+  border: 1px solid @pill-border;
+  background-color: @pill-bg;
+  animation: charging-animation 5s linear infinite;
+}
