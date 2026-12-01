@@ -103,7 +103,12 @@ hl.window_rule({
 		"max(20, min(cursor_y - 50, monitor_h - window_h + 20))", -- Y axis clamping
 	},
 })
-
+hl.window_rule({
+	match = { class = [[^io\.local\.CPicker$]], initial_title = "^Color Picker$" },
+	float = true,
+	pin = true,
+	size = { "720", "440" },
+})
 -- Opacity Overrides
 local terminals = "^(kitty|ghostty|[Kk]onsole|Alacritty|gnome-terminal|xfce[0-9]?-terminal)$"
 
