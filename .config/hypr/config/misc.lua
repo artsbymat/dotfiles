@@ -1,3 +1,5 @@
+local colors = require("config.colors")
+
 hl.config({
 	dwindle = {
 		preserve_split = true,
@@ -12,7 +14,7 @@ hl.config({
 	},
 	misc = {
 		col = {
-			splash = CACHYLGREEN,
+			splash = colors.splash,
 		},
 		middle_click_paste = false,
 		enable_swallow = true,
