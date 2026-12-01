@@ -1,5 +1,7 @@
 [ui]
 show_hidden = true
+recursive_search = "skim"
+recursive_search_scope = "current"
 
 [[repos]]
 name = "home-dotfiles"
