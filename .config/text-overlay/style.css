@@ -1,0 +1,60 @@
+/* text-overlay appearance (GTK4 CSS)
+ * Uses Noctalia's generated GTK4 color scheme (~/.config/gtk-4.0/noctalia.css).
+ * Edit this file and run `text-overlay reload` to apply changes live.
+ */
+
+@import url("file:///home/rahmat/.config/gtk-4.0/noctalia.css");
+
+@define-color bubble_bg mix(@window_fg_color, #ffffff, 0.35);
+@define-color bubble_border alpha(@window_bg_color, 0.15);
+@define-color text_color @window_bg_color;
+
+window.overlay-window {
+  background-color: transparent;
+}
+
+.chat-item {
+  opacity: 1;
+  transition: opacity 400ms ease-out;
+}
+
+.chat-item.fading {
+  opacity: 0;
+}
+
+/* Chat bubble (shared by sent messages and live draft bubble) */
+.chat-bubble {
+  font-family: Inter;
+  font-size: 32px;
+  color: @text_color;
+  background-color: @bubble_bg;
+  border: 1px solid @bubble_border;
+  border-radius: 16px;
+  padding: 8px 14px;
+  box-shadow: 0 2px 10px var(--shade-color);
+}
+
+/* Speech bubble tail at the bottom edge */
+.chat-tail {
+  min-width: 12px;
+  min-height: 9px;
+  margin-top: -1px;
+}
+
+.corner-left .chat-tail {
+  margin-left: 14px;
+  background-image: linear-gradient(
+    to bottom right,
+    @bubble_bg 49%,
+    transparent 51%
+  );
+}
+
+.corner-right .chat-tail {
+  margin-right: 14px;
+  background-image: linear-gradient(
+    to bottom left,
+    @bubble_bg 49%,
+    transparent 51%
+  );
+}

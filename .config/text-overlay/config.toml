@@ -1,0 +1,25 @@
+# text-overlay configuration
+# After editing, run `text-overlay reload` to apply changes live.
+
+[layout]
+position = "bottom-right"   # top-left | top-right | bottom-left | bottom-right
+margin_x = 24
+margin_y = 24
+max_width = 420
+max_messages = 6
+
+[behavior]
+message_ttl_seconds = 8     # Seconds before a message fades out
+fade_out_ms = 400           # Fade-out transition duration (ms)
+auto_exit_on_send = false   # false: stay in typing mode after Enter, press Esc to exit
+
+# Optional: uncomment to override font from style.css
+[style]
+# font_family = "JetBrains Mono"
+# font_size = 16
+
+# Mechvibes typing sound pack (~/.config/text-overlay/sound/<pack>/config.json)
+[sound]
+enabled = true
+pack = "r2-538d10d8"        # Available packs: "r2-538d10d8" (Creamy By Davxno) or "r1-ef103536" (Deep Cream Muted Thock)
+volume = 1.0               # 0.0 - 1.0
