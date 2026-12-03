@@ -1,6 +1,7 @@
 [Added Associations]
 application/pdf=org.gnome.Evince.desktop;
 image/png=com.interversehq.qView.desktop;
+image/jpeg=com.interversehq.qView.desktop;
 
 [Default Applications]
 application/pdf=org.gnome.Evince.desktop;
@@ -9,3 +10,4 @@ inode/directory=org.kde.dolphin.desktop;
 text/plain=org.gnome.TextEditor.desktop;
 x-scheme-handler/http=brave-origin.desktop;
 x-scheme-handler/https=brave-origin.desktop;
+image/jpeg=com.interversehq.qView.desktop
