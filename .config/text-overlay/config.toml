@@ -22,4 +22,14 @@ auto_exit_on_send = false   # false: stay in typing mode after Enter, press Esc 
 [sound]
 enabled = true
 pack = "r2-538d10d8"        # Available packs: "r2-538d10d8" (Creamy By Davxno) or "r1-ef103536" (Deep Cream Muted Thock)
-volume = 1.0               # 0.0 - 1.0
+volume = 0.85               # 0.0 - 1.0
+
+# Liquid Glass bubbles (inspired by glass-lib optics; pairs with Hyprland layerrule blur)
+[glass]
+enabled = true
+material = "clear"        # "regular" | "clear" | "thick" | "dark"
+light_angle_deg = 125.0     # Directional light angle (degrees)
+rim_intensity = 1.0         # Dual-lobe specular rim strength (0.0 - 2.0)
+tint_strength = -1.0        # -1.0 = material default, or 0.0 - 1.0 override
+chroma_strength = 0.40      # Subtle prismatic chromatic glint on the curved rim (0.0 - 1.0)
+corner_radius = 18.0        # Bubble corner radius (px)

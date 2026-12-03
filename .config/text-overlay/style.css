@@ -25,7 +25,7 @@ window.overlay-window {
 /* Chat bubble (shared by sent messages and live draft bubble) */
 .chat-bubble {
   font-family: Inter;
-  font-size: 32px;
+  font-size: 24px;
   color: @text_color;
   background-color: @bubble_bg;
   border: 1px solid @bubble_border;
