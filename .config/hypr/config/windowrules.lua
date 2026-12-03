@@ -184,3 +184,12 @@ hl.window_rule({
 	match = { title = ".*WhatsApp.*" },
 	no_screen_share = true,
 })
+
+-- text overlay blur
+hl.layer_rule({
+	name = "text-overlay-glass",
+	match = { namespace = "^text-overlay$" },
+	blur = true,
+	ignore_alpha = 0.05, -- abaikan area transparan & shadow tipis agar blur tepat di dalam bubble
+	no_anim = true, -- opsional: hilangkan animasi resize layer saat mengetik
+})

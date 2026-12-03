@@ -3,7 +3,7 @@
 TERMINAL = "footclient"
 FILE_MANAGER = "luciole"
 BROWSER = "brave-origin"
-EDITOR = "gnome-text-editor --new-window"
+EDITOR = "subl3"
 CALCULATOR = "gnome-calculator"
 
 -- Monitors
