@@ -39,8 +39,9 @@ alias vim 'nvim'
 alias rm 'trash'
 alias ls 'eza --group-directories-first'
 alias tree 'eza --tree'
-alias cat 'bat --style=plain --pager=never'
+alias cat 'bat --style=plain --paging=never'
 alias p 'ping 8.8.8.8'
+alias upgradeall='paru -Syu --sudoloop'
 
 alias dotfiles '/usr/bin/git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME'
 
@@ -67,3 +68,4 @@ starship init fish | source
 # PATH
 fish_add_path ~/.bin
 fish_add_path ~/.local/bin
+fish_add_path ~/.cargo/bin
